@@ -389,6 +389,16 @@ section { padding: var(--sec-y) 0; }
   .nav-logo { font-size: 21px; }
 }
 
+/* ---------- Notice slot: leave the div completely empty to hide it ---------- */
+.news {
+  background: var(--paper-light);
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+  padding: 14px max(var(--pad-x), calc((100% - 1160px) / 2 + var(--pad-x)));
+}
+.news a { color: var(--green-primary); }
+.news:empty { display: none; }
+
 /* ---------- Hero ---------- */
 .hero {
   background:
@@ -1184,6 +1194,7 @@ footer { background: var(--green-deep); color: rgba(245,243,238,0.6); padding: 5
     </div>
   </div>
 </nav>
+<div class="news"></div>
 
 <header class="hero" id="top">
   <div class="hero-grid">
